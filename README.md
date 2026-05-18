@@ -33,8 +33,6 @@ Building beginner-friendly Data Science projects
 Practicing Python daily
 Exploring Machine Learning algorithms
 Improving problem-solving skills
-📈 GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?https://github.com/makhdoomiusman777-cmd/makhdoomiusman777/tree/mainusername=&show_icons=true&theme=tokyonight" alt="GitHub Stats" /> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=makhdoomiusman777&layout=compact&theme=tokyonight" alt="Top Languages" /> </p>
 🌐 Connect With Me
 <!-- LinkedIn: https://linkedin.com/in/your-profile -->
 <!-- Portfolio: https://yourwebsite.com -->
